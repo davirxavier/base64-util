@@ -1,0 +1,23 @@
+{
+  "name": "Base64Util",
+  "version": "1.0.0",
+  "description": "Minimal streaming Base64 encoder with callback output.",
+  "keywords": [
+    "base64",
+    "streaming",
+    "encoder",
+    "embedded",
+    "esp32"
+  ],
+  "authors": [
+    {
+      "name": "D. Xavier"
+    }
+  ],
+  "license": "MIT",
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["*"],
+  "build": {
+    "includeDir": "src"
+  }
+}
